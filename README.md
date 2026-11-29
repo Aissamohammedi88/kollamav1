@@ -74,7 +74,7 @@ Kollama provides 10 dedicated domains directly from the terminal (`kollama plan`
 ### Quick Install (Automated)
 
 ```bash
-git clone https://github.com/your-username/kollama.git
+git clone https://github.com/Aissamohammedi88/kollamav1.git
 cd kollama
 chmod +x install.sh
 ./install.sh
